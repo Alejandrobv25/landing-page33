@@ -1,8 +1,7 @@
-
 /* 
 
     You can write your own styles here...
-    
+
     
     ...Or you can use the import command to include 
     other sylesheets into your bunde as well, e.j:
@@ -10,3 +9,50 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+.navbar-custom {
+  background-color: #3e2d5c; /* Cambia este valor por el color que quieras */             /* Color del texto */
+}
+
+.navbar-custom .nav-link,
+.navbar-custom .navbar-brand {
+  color: #fff; /* Asegura que los enlaces sean blancos */
+}
+.navbar-custom .nav-link:hover {
+  color: #d1c4e9; /* Color al pasar el mouse */
+}
+
+
+.card-img-custom {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+.card-custom {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-btn-center {
+  display: flex;
+  justify-content: center;
+  margin-top: auto; /* Empuja el botón hacia abajo */
+}
+
+.my-btn {
+  background-color: #7c3aed; /* Cambia este valor por el color que quieras */
+  color: #fff; /* Color del texto */
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+  transition: background 0.2s;
+}
+.my-btn:hover {
+  background-color: #5b21b6; /* Color al pasar el mouse */
+}
+
+.card-title {
+  display: flex;
+  justify-content: center;
+}
